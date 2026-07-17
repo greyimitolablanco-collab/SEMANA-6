@@ -1,0 +1,8 @@
+La recepción estructurada de reportes permite a 
+las plataformas procesar y clasificar la información
+ automáticamente, acelerando los tiempos de respuesta. 
+ Al estandarizar datos clave como la ubicación y el tipo 
+ de incidente, se eliminan ambigüedades y se facilita el
+  análisis estadístico. Esto optimiza la asignación de
+   recursos y mejora la coordinación con entidades públicas,
+    logrando una gestión ciudadana mucho más eficiente y transparente.

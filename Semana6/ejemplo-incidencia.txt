@@ -1,0 +1,5 @@
+{
+      "tipo": "Servicio de agua Potable",
+        "descripcion": "La comunidad indica que tras varios dias sin agua potable, ésta llegó turbia y así ha continuado los últimos 3 días."
+}
+}
